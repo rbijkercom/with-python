@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>With Python</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main>
+      <p class="eyebrow">Python API · browser frontend</p>
+      <h1>Say hello</h1>
+      <p class="lead">
+        This page calls <code>GET /api/greeting</code> on the FastAPI backend.
+      </p>
+      <form id="greet-form">
+        <label for="name">Name</label>
+        <div class="row">
+          <input id="name" name="name" type="text" maxlength="80" value="world" required />
+          <button type="submit">Greet</button>
+        </div>
+      </form>
+      <p id="result" class="result" role="status" aria-live="polite"></p>
+    </main>
+    <script src="app.js"></script>
+  </body>
+</html>
