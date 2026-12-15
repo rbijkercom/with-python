@@ -1,4 +1,4 @@
-const API_BASE = "https://with-python.onrender.com";
+const API_BASE = window.location.origin;
 
 const form = document.querySelector("#greet-form");
 const nameInput = document.querySelector("#name");
@@ -26,7 +26,7 @@ form.addEventListener("submit", async (event) => {
     result.classList.add("error");
     result.textContent =
       error instanceof TypeError
-        ? "Could not reach the API at with-python.onrender.com."
+        ? "Could not reach the API."
         : error.message;
   } finally {
     button.disabled = false;

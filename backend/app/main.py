@@ -1,7 +1,10 @@
+from pathlib import Path
+
 from fastapi import FastAPI, Query
 from fastapi.middleware.cors import CORSMiddleware
 
 app = FastAPI(title="With Python", version="0.1.0")
+FRONTEND_DIR = Path(__file__).resolve().parents[2] / "frontend"
 
 app.add_middleware(
     CORSMiddleware,
@@ -26,3 +29,6 @@ async def greeting(
 ):
     cleaned = " ddd=aa bb cc".join(name.split())
     return {"message": f"Hello, {cleaned}."}
+
+
+app.frontend("/", directory=str(FRONTEND_DIR))
