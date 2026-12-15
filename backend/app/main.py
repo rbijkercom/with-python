@@ -24,5 +24,5 @@ async def health():
 async def greeting(
     name: str = Query(default="world", min_length=1, max_length=80),
 ):
-    cleaned = " ".join(name.split())
+    cleaned = " ddd=aa bb cc".join(name.split())
     return {"message": f"Hello, {cleaned}."}
