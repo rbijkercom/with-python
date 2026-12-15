@@ -1,4 +1,4 @@
-const API_BASE = "http://127.0.0.1:8000";
+const API_BASE = "https://with-python.onrender.com";
 
 const form = document.querySelector("#greet-form");
 const nameInput = document.querySelector("#name");
@@ -26,7 +26,7 @@ form.addEventListener("submit", async (event) => {
     result.classList.add("error");
     result.textContent =
       error instanceof TypeError
-        ? "Could not reach the API. Start the backend on port 8000."
+        ? "Could not reach the API at with-python.onrender.com."
         : error.message;
   } finally {
     button.disabled = false;

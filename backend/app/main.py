@@ -6,6 +6,7 @@ app = FastAPI(title="With Python", version="0.1.0")
 app.add_middleware(
     CORSMiddleware,
     allow_origins=[
+        "https://with-python.vercel.app",
         "http://localhost:8080",
         "http://127.0.0.1:8080",
     ],
